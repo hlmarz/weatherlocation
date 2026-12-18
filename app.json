@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Weather Timestamp Camera",
+    "slug": "weather-timestamp-camera",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan aplikasi mengakses kamera untuk mengambil foto."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Izinkan aplikasi mengakses lokasi untuk menampilkan alamat dan cuaca."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Izinkan aplikasi menyimpan foto ke galeri.",
+          "savePhotosPermission": "Izinkan aplikasi menyimpan foto ke galeri."
+        }
+      ]
+    ]
+  }
+}
